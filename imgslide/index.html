@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IMAGE-SLIDER</title>
+        <link rel="stylesheet" href="Style.css">
+        <!-- this is just arrow of right and left for this href link integrity is just for security -->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+            integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+
+             <div class="h1"><h1>IMAGE SLIDER</h1></div>
+
+        <div class="container">
+            <div class="slide">
+
+                <!-- item 1 hai yeh jaha background mein ye image dalli hai or issi ke upar with the help of css switcheland shoe kwerega  -->
+
+                <div class="item"style="background-image: url(https://i.ibb.co/qCkd9jS/img1.jpg);">
+                    <div class="content">
+                        <div class="name">Switzerland</div>
+                    </div>
+                </div>
+                
+                <!--item-2  -->
+
+                <div class="item"style="background-image: url(https://i.ibb.co/jrRb11q/img2.jpg);">
+                    <div class="content">
+                        <div class="name">Finland</div>
+                    </div>
+                </div>
+
+                <!-- item 3 -->
+
+                <div class="item" style="background-image: url(https://i.ibb.co/NSwVv8D/img3.jpg);">
+                    <div class="content">
+                        <div class="name">Iceland</div>
+                    </div>
+                </div>
+
+                <!-- item 4 -->
+
+                <div class="item"style="background-image: url(https://i.ibb.co/Bq4Q0M8/img4.jpg);">
+                    <div class="content">
+                        <div class="name">Australia</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+              <!-- this is for button which is outside the container -->
+            <div class="button">
+                <button id="prev-button" class="prev"><i class="fa-solid fa-angles-left"></i></button>
+                <div id="count-display">0</div>
+                <button id="next-button" class="next"><i class="fa-solid fa-angles-right"></i></button>
+            </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
